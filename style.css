@@ -1,0 +1,74 @@
+body {
+            font-family: Arial;
+            background: #f2f2f2;
+            padding: 20px;
+        }
+
+        #box {
+            background: white;
+            width: 350px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        input,
+        textarea,
+        button {
+            width: 100%;
+            margin: 5px 0;
+            padding: 8px;
+            border-radius: 5px;
+        }
+
+        .note {
+            background: #fff;
+            padding: 10px;
+            border-radius: 6px;
+            margin: 8px 0;
+            box-shadow: 0 0 5px rgba(0, 0, 0, .2);
+        }
+
+        .note p {
+            margin: 0;
+        }
+
+        .btnEdit,
+        .btnDel {
+            width: auto;
+            padding: 6px 14px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.3s ease;
+        }
+
+       
+        .btnEdit {
+            background: #ff9800;
+            color: white;
+        }
+
+        .btnEdit:hover {
+            background: #e58900;
+            transform: scale(1.05);
+        }
+
+       
+        .btnDel {
+            background: #e63946;
+            color: white;
+        }
+
+        .btnDel:hover {
+            background: #c82333;
+            transform: scale(1.05);
+        }
+
+        .note button {
+            margin-right: 8px;
+            display: inline-block;
+            margin-top: 6px;
+        }
